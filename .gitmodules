@@ -1,0 +1,6 @@
+[submodule "EchillBackend"]
+	path = EchillBackend
+	url = https://github.com/phamhoanghuy2004/EchillBackend.git
+[submodule "FrontEndOnlineECourse"]
+	path = FrontEndOnlineECourse
+	url = https://github.com/phamhoanghuy2004/FrontEndOnlineECourse.git
